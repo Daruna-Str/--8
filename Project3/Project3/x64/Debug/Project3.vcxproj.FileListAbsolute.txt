@@ -1,0 +1,3 @@
+A:\Програмування\Project3\Project3\x64\Debug\Project3.vcxproj.AssemblyReference.cache
+A:\Програмування\Project3\Project3\x64\Debug\Project3.MyForm.resources
+A:\Програмування\Project3\Project3\x64\Debug\Project3.vcxproj.GenerateResource.cache
